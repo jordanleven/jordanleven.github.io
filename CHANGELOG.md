@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [2.11.0](https://github.com/jordanleven/jordanleven.com/compare/v2.10.0...v2.11.0) (2026-11-23)
+
+
+### Features
+
+* Let PageTitle take its heading as a slot ([5f6c249](https://github.com/jordanleven/jordanleven.com/commit/5f6c249357a691978c3daa5e41163dbac27186b2))
+* Refresh the homepage introduction ([8d10dba](https://github.com/jordanleven/jordanleven.com/commit/8d10dba292525e2b966c67ff4320e179c92cd428))
+
+
+### Bug Fixes
+
+* Cache the site's static assets and images ([d017a26](https://github.com/jordanleven/jordanleven.com/commit/d017a2632b2267bdce0f85d4275f16d290977462))
+* Let PageTitle's consumers win on first paint ([6bd6e4e](https://github.com/jordanleven/jordanleven.com/commit/6bd6e4ec9f7504ef2c34d82f72ee1479d502013a))
+* Load the site's fonts before first paint ([eabd2ac](https://github.com/jordanleven/jordanleven.com/commit/eabd2ac837aa84b834414370bb10210b24f343ca))
+* Render icons in the server-rendered HTML ([679195b](https://github.com/jordanleven/jordanleven.com/commit/679195b2f6561a2d044c3208065274fcde2367cb))
+
 ## [2.10.0](https://github.com/jordanleven/jordanleven.com/compare/v2.9.0...v2.10.0) (2026-11-14)
 
 

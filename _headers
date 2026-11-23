@@ -1,0 +1,13 @@
+# Everything directly under /_nuxt/ is content-hashed, so it can be cached
+# for good. The :file placeholder matches a single path segment, which
+# leaves out /_nuxt/builds/, where latest.json keeps a fixed name and has
+# to stay fresh for Nuxt to spot a new deploy.
+/_nuxt/:file
+  Cache-Control: public, max-age=31536000, immutable
+
+# /_ipx/ holds Nuxt Image's resized copies of the site's images. Without
+# a rule, Netlify serves them with max-age=0, so every reload waits on a
+# 304 before painting them. Their URLs aren't content-hashed, so they get
+# a week plus stale-while-revalidate rather than immutable.
+/_ipx/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
