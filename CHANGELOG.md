@@ -2,6 +2,34 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [2.12.0](https://github.com/jordanleven/jordanleven.com/compare/v2.11.0...v2.12.0) (2026-11-25)
+
+
+### Features
+
+* Add a gated hobbies section to the homepage ([16a567f](https://github.com/jordanleven/jordanleven.com/commit/16a567fbe84a5d58e48fe8193ea75821cdff3b78))
+* Animate images while they load ([948cd38](https://github.com/jordanleven/jordanleven.com/commit/948cd386eea457bfaaf959e6b5365d22689da07b))
+* Extract a shared photo lightbox ([4cf9bde](https://github.com/jordanleven/jordanleven.com/commit/4cf9bde509472b8feb242b1a7fe1d1a4e74ff08d))
+* Rebuild the photo lightbox to the new design ([fd4d3c5](https://github.com/jordanleven/jordanleven.com/commit/fd4d3c51ccd227264f4a31b1f7fdcc72cb620bd6))
+* Show Featured Work as two rows of three ([6ddbcb4](https://github.com/jordanleven/jordanleven.com/commit/6ddbcb4bfbcf1ad7184a9f6b0455f1b070eea3ff))
+* Show hobby cards with titles only ([896fa4e](https://github.com/jordanleven/jordanleven.com/commit/896fa4e72f9a4796a5d208c39f047d224e43e5c5))
+* Show the work page's featured tiles three up ([cc03add](https://github.com/jordanleven/jordanleven.com/commit/cc03addafa6e9169a7c011d25c3855cca6ca0862))
+* Turn on the hobbies flag in QA ([ea46b89](https://github.com/jordanleven/jordanleven.com/commit/ea46b899e7c00eafd8dc45c700e2a7e6efc2e09c))
+
+
+### Bug Fixes
+
+* Bring muted greys up to WCAG AA contrast ([ac3b34c](https://github.com/jordanleven/jordanleven.com/commit/ac3b34c32c308907c1f5d751afbdd30e96eaa236))
+* Even out gutters and centre the hero portrait ([53e3415](https://github.com/jordanleven/jordanleven.com/commit/53e3415e39c62458f42cca0488ac866fcfb77f31))
+* Keep hover styles off touch screens ([e52303e](https://github.com/jordanleven/jordanleven.com/commit/e52303e6feec6a72e7a12d35aa77c62505c92c1b))
+* Keep hover titles bright orange in dark mode ([b510b27](https://github.com/jordanleven/jordanleven.com/commit/b510b275651a9b52862663a0002fcfdf94df46f3)), closes [#fc6125](https://github.com/jordanleven/jordanleven.com/issues/fc6125)
+* Keep the scroll position on reload and Back ([5ccaae7](https://github.com/jordanleven/jordanleven.com/commit/5ccaae7a79bd7ed82ca9186712b489944e917e4a))
+* Light writing titles on focus, not on taps ([8999900](https://github.com/jordanleven/jordanleven.com/commit/8999900be73dbe8edfcde616618f2fd56b95f69a))
+* Line up project tile images across each row ([640b902](https://github.com/jordanleven/jordanleven.com/commit/640b902c87a38792864a14b1240dc48bcdd31872))
+* Set the page language on content pages ([4232ba5](https://github.com/jordanleven/jordanleven.com/commit/4232ba5bf6725920632f11bf79cce640537ddbfb))
+* Show the video play button focus ring ([d120f00](https://github.com/jordanleven/jordanleven.com/commit/d120f005c926ecadc1986df98583a590c3e5262b))
+* Turn every flag off in unknown environments ([64b63b5](https://github.com/jordanleven/jordanleven.com/commit/64b63b565d86dfbb399c62e67fb45ef6c693647b))
+
 ## [2.11.0](https://github.com/jordanleven/jordanleven.com/compare/v2.10.0...v2.11.0) (2026-11-23)
 
 
