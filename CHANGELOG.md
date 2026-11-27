@@ -2,6 +2,36 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [2.13.0](https://github.com/jordanleven/jordanleven.com/compare/v2.12.0...v2.13.0) (2026-11-27)
+
+
+### Features
+
+* Add a hobbies content collection ([09a3037](https://github.com/jordanleven/jordanleven.com/commit/09a3037bfe347b7ba384add5b4e8070bf378b71c))
+* Add the design handoff's tokens ([c7e1735](https://github.com/jordanleven/jordanleven.com/commit/c7e173570fda7075a991c379812ca959db6c0742))
+* Build kitchen stats from the meal calendar ([67b6124](https://github.com/jordanleven/jordanleven.com/commit/67b6124803f698c7839d5ee836a1a72252deec58))
+* Scrub the lightbox's dots ([6405d17](https://github.com/jordanleven/jordanleven.com/commit/6405d1731da49d685cef4306b5e8990b0b0f405f))
+* Self-host Fira Mono ([3ca5629](https://github.com/jordanleven/jordanleven.com/commit/3ca5629f4b16de65b0646868952fe49877fd6b99))
+* Share one dots design across sliders ([d358b04](https://github.com/jordanleven/jordanleven.com/commit/d358b04264ceb94f84dc9ddef14ca78e87625a51))
+* Show hobbies as photo cards with names ([bfecd0a](https://github.com/jordanleven/jordanleven.com/commit/bfecd0acd73b23faaa82086fdde472d2bfda1829))
+* Use a new costume making photo ([ea7e0bb](https://github.com/jordanleven/jordanleven.com/commit/ea7e0bb022b22fd34ca9b4a6e42259f1b6ba94e6))
+* Use new hobby cover photos ([c3b4aa5](https://github.com/jordanleven/jordanleven.com/commit/c3b4aa568c3fe9114e751afaa5aadbdbdb01ea6f))
+* Zoom and fit photos in the mobile lightbox ([5600fde](https://github.com/jordanleven/jordanleven.com/commit/5600fdef4744e4bf3b0915df8f2d8691f94d4c2f))
+
+
+### Bug Fixes
+
+* Align the homepage slider cards ([460cce2](https://github.com/jordanleven/jordanleven.com/commit/460cce203d77b0e06b4a869291a2b69b82d7506d))
+* Drop WebKit's second tile focus ring ([0b88ac4](https://github.com/jordanleven/jordanleven.com/commit/0b88ac4a8a522651ab760c2bb0e59e610fd5adab))
+* Give the photo the bar's room without text ([28f6e56](https://github.com/jordanleven/jordanleven.com/commit/28f6e56228561063bf574c530c56e5a3148eeeb5))
+* Keep the lightbox clear of the notch ([449ac85](https://github.com/jordanleven/jordanleven.com/commit/449ac855e8622cb564b44fac16265f1a812485bb))
+* Lift every link card the same 4px ([8c6f187](https://github.com/jordanleven/jordanleven.com/commit/8c6f18781b122ab04022c4c7db3e9dd4c9134aa9))
+* Play the 404 glitch once ([a80826e](https://github.com/jordanleven/jordanleven.com/commit/a80826e2957a0013fea551acb8d4ab6a9f9d4820))
+* Round the nav links' focus ring ([b23fbcd](https://github.com/jordanleven/jordanleven.com/commit/b23fbcd9dfae5ed2a1857dc3a745b588d276b784))
+* Share one arrow link style across the site ([029fd71](https://github.com/jordanleven/jordanleven.com/commit/029fd713fb53c0b9153bcfda53bb614cffc16596))
+* Share one focus ring across the site ([f158ed0](https://github.com/jordanleven/jordanleven.com/commit/f158ed075e1a4bbf0f50854c31dbdcf8bf239ee8))
+* Strip metadata from the site's images ([5fa5d7c](https://github.com/jordanleven/jordanleven.com/commit/5fa5d7c4152f20a3b16aaace1cd3568904f912cc))
+
 ## [2.12.0](https://github.com/jordanleven/jordanleven.com/compare/v2.11.0...v2.12.0) (2026-11-25)
 
 

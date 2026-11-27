@@ -1,1 +1,0 @@
-import{B as e,W as t,g as n}from"./Bt4ZUYEw.js";import{t as r}from"#entry";var i={};function a(r,i){return e(),n(`thead`,null,[t(r.$slots,`default`)])}var o=Object.assign(r(i,[[`render`,a]]),{__name:`ProseThead`});export{o as default};
