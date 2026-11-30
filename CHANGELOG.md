@@ -2,6 +2,59 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.0.0](https://github.com/jordanleven/jordanleven.com/compare/v2.13.0...v3.0.0) (2026-11-30)
+
+
+### Features
+
+* Add Alan Grant to Costume making ([8b2a9d8](https://github.com/jordanleven/jordanleven.com/commit/8b2a9d8b8ae672b9b7cf2a098b4d059d0dfacdec))
+* Add Costume making with the Vulture ([2f1576a](https://github.com/jordanleven/jordanleven.com/commit/2f1576a0f7dccbbf7edbce256dee4635c26ca9d7))
+* Add Doctor Octopus to Costume making ([2aa9e73](https://github.com/jordanleven/jordanleven.com/commit/2aa9e73b44ba4910a9a72c3e118b7b36a1c6284f)), closes [#1231](https://github.com/jordanleven/jordanleven.com/issues/1231) [#18](https://github.com/jordanleven/jordanleven.com/issues/18)
+* Add Electro to Costume making ([564140d](https://github.com/jordanleven/jordanleven.com/commit/564140dabe562d692eaf67069238f88293990b9d)), closes [#18](https://github.com/jordanleven/jordanleven.com/issues/18)
+* Add Sandman to Costume making ([6a9b280](https://github.com/jordanleven/jordanleven.com/commit/6a9b28099413ddf1b3f125bd6509b818c134a852))
+* Add the Costume making hobby 404 ([0a43068](https://github.com/jordanleven/jordanleven.com/commit/0a43068f4669d4aa5851d608463cee2d3e6054b3))
+* Add the hobbies index page ([8cae31c](https://github.com/jordanleven/jordanleven.com/commit/8cae31c6fd60c5ecc6a73d0f2fb377bd266d56f2))
+* Add the hobby 404 rotation and Magic design ([fed5a92](https://github.com/jordanleven/jordanleven.com/commit/fed5a9294caa4172ce539be8d736f3c6caab215d)), closes [#23](https://github.com/jordanleven/jordanleven.com/issues/23)
+* Add the Kitchen & bar hobby 404 ([b405c99](https://github.com/jordanleven/jordanleven.com/commit/b405c99046d38c1600c9682d12a4d490612d8d26))
+* Add the Kitchen & bar hobby page ([53d42cd](https://github.com/jordanleven/jordanleven.com/commit/53d42cd5944f38da722f20bb0011d0547a05eb5b))
+* Add the Lizard to Costume making ([045f9b4](https://github.com/jordanleven/jordanleven.com/commit/045f9b4bfb96224d7e8d297a02f4d464c28c967a))
+* Add the Magic hobby page ([e20533d](https://github.com/jordanleven/jordanleven.com/commit/e20533df48db562758fa79d73160bcda7b14bf76))
+* Add the Photography hobby 404 ([cf13480](https://github.com/jordanleven/jordanleven.com/commit/cf13480ce4c95619caf13eab297a13b0f49e7b7a))
+* Add the Photography hobby page ([cb21a22](https://github.com/jordanleven/jordanleven.com/commit/cb21a2226842baf8679350789edff2a5d6bd2d36))
+* Add the shared hobby page shell ([5ce469e](https://github.com/jordanleven/jordanleven.com/commit/5ce469efe833aa01109fd9d06a51746ae4aad74b))
+* Give every photo tile the shared hover ([44e8fbe](https://github.com/jordanleven/jordanleven.com/commit/44e8fbe023f6f6df8eb302efdb347d3be09622f5))
+* Hide the dots for a single slide ([9eeeda3](https://github.com/jordanleven/jordanleven.com/commit/9eeeda3d153db1c8bd82ceb96f152df708fd6875))
+* Launch the hobbies in production ([89a2c9c](https://github.com/jordanleven/jordanleven.com/commit/89a2c9caece939a8cb884ae7091ba5d531fe8a1c)), closes [#23](https://github.com/jordanleven/jordanleven.com/issues/23)
+* List this week's meals in the kitchen stats ([cbc662b](https://github.com/jordanleven/jordanleven.com/commit/cbc662bab5690c0ee5f42bb689e26252acf98184))
+* Loop the build pages' Older and Newer cards ([3c088f9](https://github.com/jordanleven/jordanleven.com/commit/3c088f9e10e68d84081bf5d5e5bd0b9976384cdb))
+* Return videos to their poster when they end ([dab6673](https://github.com/jordanleven/jordanleven.com/commit/dab6673f5cd04fe8f520db3fa48cf019b9913581))
+* Share the photo grid's hover with work pages ([12a60b6](https://github.com/jordanleven/jordanleven.com/commit/12a60b694af67eaa3aa419d393814023b473fb66))
+* Show a photo grid without JavaScript ([edd8d3e](https://github.com/jordanleven/jordanleven.com/commit/edd8d3eab3888b41ff0d80b45dbb6ef16bfa9ce4))
+* Show lightbox details under the photo on phones ([2cd6c73](https://github.com/jordanleven/jordanleven.com/commit/2cd6c7343359b4c6d465920e3d72abd2ae1adabf))
+* Show the lineup as a poster grid on phones ([88da424](https://github.com/jordanleven/jordanleven.com/commit/88da424270971a941dc9dfa6c33d3a5c81080081))
+* Show videos on costume build pages ([7117539](https://github.com/jordanleven/jordanleven.com/commit/7117539c34ae9f92f5d81b25c2d2114cb4e16d8b))
+* Start hobby videos without captions ([674d29d](https://github.com/jordanleven/jordanleven.com/commit/674d29db1423d1368af732409d1097ac12bef331))
+* Weight the homepage's phone sliders ([428009e](https://github.com/jordanleven/jordanleven.com/commit/428009ed239d133b18f358e08cfb094e71cb9018))
+
+
+### Bug Fixes
+
+* Check for the client with import.meta ([9476f77](https://github.com/jordanleven/jordanleven.com/commit/9476f77cafd065314de268c565507e3336e58071))
+* Drop the Force Refresh download count ([9eaec61](https://github.com/jordanleven/jordanleven.com/commit/9eaec61ec183a74c2a1895fe1bcb0be779abccc5))
+* Give the dots one root rule ([578bf5e](https://github.com/jordanleven/jordanleven.com/commit/578bf5e10ed8295e1475006ac1c223b5abb4b66c))
+* Keep the homepage headline growing ([b9bd093](https://github.com/jordanleven/jordanleven.com/commit/b9bd093d4a48274547eb71cfdafab24863a2ec70))
+* Let consumers outrank the dots and kicker ([b3b7587](https://github.com/jordanleven/jordanleven.com/commit/b3b7587f50d816b3e4af34f897b08767c6e24dad))
+* Match the breakpoints in styles and images ([2b5ee2f](https://github.com/jordanleven/jordanleven.com/commit/2b5ee2f7a4388a5c794e15901ab0e65a69dc5fdd))
+* Paint the page header at its final spacing ([4297122](https://github.com/jordanleven/jordanleven.com/commit/4297122c98ad7043ca9889d752aac189eaf09b1f))
+* Read hobby card photo sizes at breakpoints ([a6e6230](https://github.com/jordanleven/jordanleven.com/commit/a6e62302b37a331c531035db2c3fdefbbebcb1ea))
+* Ring plain links with the shared focus ring ([0235d25](https://github.com/jordanleven/jordanleven.com/commit/0235d2537746b1f4bc4baf83bff0589304081113))
+* Round photos, rows and tiles on the tokens ([9d5562f](https://github.com/jordanleven/jordanleven.com/commit/9d5562fdd2c46b9629b2a284b836f6483b71e559))
+* Show only the open build's title on tablets ([dfdb8be](https://github.com/jordanleven/jordanleven.com/commit/dfdb8bec1f6187aca6efc394c71b2e0052ada819))
+* Show sharp video posters ([192dae8](https://github.com/jordanleven/jordanleven.com/commit/192dae87d6b3cc12c9e2a059bb02e1f2251c280c))
+* Slide the lightbox dots round the end ([6c06283](https://github.com/jordanleven/jordanleven.com/commit/6c06283fcf07cec9f7188e16cf0989bd6680543f))
+* Start the video on the first tap on phones ([ee66b4b](https://github.com/jordanleven/jordanleven.com/commit/ee66b4be328f054d6dc19e246c189352fb087d07))
+* Wrap the lightbox past the first image ([e344085](https://github.com/jordanleven/jordanleven.com/commit/e344085ef539070aa47f74afe3f796eebb89f76f))
+
 ## [2.13.0](https://github.com/jordanleven/jordanleven.com/compare/v2.12.0...v2.13.0) (2026-11-27)
 
 

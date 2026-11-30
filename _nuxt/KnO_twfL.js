@@ -1,1 +1,0 @@
-import{B as e,W as t,g as n}from"./CevpNrMX.js";import{t as r}from"#entry";var i={};function a(r,i){return e(),n(`code`,null,[t(r.$slots,`default`)])}var o=Object.assign(r(i,[[`render`,a]]),{__name:`ProseCode`});export{o as default};
