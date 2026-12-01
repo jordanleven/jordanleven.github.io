@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{T as e}from"#entry";import{f as t,p as n}from"./D2IdgJG4.js";var r={hobbies:n},i=(e,n)=>{let r=t.indexOf(n),i=r!==-1;return Object.fromEntries(Object.entries(e).map(([e,n])=>[e,i&&r<=t.indexOf(n)]))},a=()=>{let{public:{appEnv:t}}=e(),n=i(r,t);return{isFeatureFlagActive:e=>n[e]??!1}};export{a as t};

@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.1.0](https://github.com/jordanleven/jordanleven.com/compare/v3.0.0...v3.1.0) (2026-12-01)
+
+
+### Features
+
+* Date the Kitchen card's On the menu week ([891a24f](https://github.com/jordanleven/jordanleven.com/commit/891a24ff641e421b76d8faeeba5bb9c1be46ea9f))
+* Show recent meals instead of this week's ([b1a30df](https://github.com/jordanleven/jordanleven.com/commit/b1a30dff3fef724da928b2182a620c2dab995fbd))
+* Swap the middle dot separators for icons ([d8bfc59](https://github.com/jordanleven/jordanleven.com/commit/d8bfc595f5714410cd0252d5e728bdb3fba65670))
+* Update the Kitchen & bar photos ([cf912ae](https://github.com/jordanleven/jordanleven.com/commit/cf912ae6bf48581f0ebb5b9f884e56b7196a065c))
+
+
+### Bug Fixes
+
+* Add a honeypot field to the contact form ([2bb3e01](https://github.com/jordanleven/jordanleven.com/commit/2bb3e01f70006796efbe93c30dd13381b8c01943))
+* Send security headers on every response ([f8f543c](https://github.com/jordanleven/jordanleven.com/commit/f8f543c7a6e177fa8247ff183ce0402d0da81ff4))
+* Title every page the same way ([51f349f](https://github.com/jordanleven/jordanleven.com/commit/51f349fc350e2f8357a6a8f8b7f4e3bbef023222))
+
 ## [3.0.0](https://github.com/jordanleven/jordanleven.com/compare/v2.13.0...v3.0.0) (2026-11-30)
 
 
