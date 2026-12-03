@@ -2,6 +2,33 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.2.0](https://github.com/jordanleven/jordanleven.com/compare/v3.1.1...v3.2.0) (2026-12-03)
+
+
+### Features
+
+* Count kitchen stats as of Monday or the 1st ([2c6728a](https://github.com/jordanleven/jordanleven.com/commit/2c6728abb1f96df53770798f33f7e615429f9980))
+* Fade in the breadcrumb's underline on hover ([8320e3c](https://github.com/jordanleven/jordanleven.com/commit/8320e3c26b4f59641d8545191a9cde458378a7b3))
+* Fall back on the latest new recipe ([621c2df](https://github.com/jordanleven/jordanleven.com/commit/621c2df64193a7310738071f71c77d556628e599))
+* Make the kicker the breadcrumb ([e4aa31e](https://github.com/jordanleven/jordanleven.com/commit/e4aa31e68a9cb74a251abc10ee45bb795b8f3915))
+* Redesign Magic in two splits ([1c262cf](https://github.com/jordanleven/jordanleven.com/commit/1c262cf9da3a5a5890f64680da260640ea332b31))
+* Ripple the photo river on closing a photo ([155f1f2](https://github.com/jordanleven/jordanleven.com/commit/155f1f256654a1c83eb43426a52a4b316df15381))
+* Say "In 2026" once the stats year is over ([9a1285a](https://github.com/jordanleven/jordanleven.com/commit/9a1285a17c526003da2089c194360181e7f7585f))
+* Settle the analytics status into the footer ([25b8e78](https://github.com/jordanleven/jordanleven.com/commit/25b8e780ddbf6d5f12add3701e50c054aa204dd2))
+* Start Magic's backpack line with "But" ([e4192ef](https://github.com/jordanleven/jordanleven.com/commit/e4192efb1d77d8e9ac281202c0b5fd68d7b0efa3))
+* Start Magic's text at the video's edge ([fd4d86a](https://github.com/jordanleven/jordanleven.com/commit/fd4d86a83ca9865ad46e9de8775dbd930ca60cf0))
+
+
+### Bug Fixes
+
+* Center the kitchen card's dishes on phones ([b6df487](https://github.com/jordanleven/jordanleven.com/commit/b6df487372016969159f90c647b9ce25bfb296db))
+* Fix the no-JavaScript notice's styling ([ae6346c](https://github.com/jordanleven/jordanleven.com/commit/ae6346cd86abe821915b657bbf2369064af92abc))
+* Keep YouTube captions off by default ([88ef2f5](https://github.com/jordanleven/jordanleven.com/commit/88ef2f527341183584538f6351100f455095b8f3))
+* Link photo tiles to their images ([443164c](https://github.com/jordanleven/jordanleven.com/commit/443164c42540c1d2f4a28072a3ac792f84f994e3))
+* Link the video thumbnails to YouTube ([b690e78](https://github.com/jordanleven/jordanleven.com/commit/b690e787173d72315fd64e477b89b57e1a0e9766))
+* Prerender the not-found page into 404.html ([aa8e16a](https://github.com/jordanleven/jordanleven.com/commit/aa8e16a0ffff6dcca4445966085cf1b45a5cac12))
+* Send the contact form without JavaScript ([8967fd5](https://github.com/jordanleven/jordanleven.com/commit/8967fd5c6d56022531390339194bd6fed2583c5d))
+
 ### [3.1.1](https://github.com/jordanleven/jordanleven.com/compare/v3.1.0...v3.1.1) (2026-12-01)
 
 ## [3.1.0](https://github.com/jordanleven/jordanleven.com/compare/v3.0.0...v3.1.0) (2026-12-01)
