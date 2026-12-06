@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{B as e,Dt as t,G as n,H as r,n as i,rt as a,tt as o}from"#entry";var s={class:`page-title`},c=i(n({__name:`PageTitle`,props:{title:{}},setup(n){return(i,c)=>(o(),e(`h1`,s,[a(i.$slots,`default`,{},()=>[r(t(n.title),1)],!0)]))}}),[[`__scopeId`,`data-v-88831e81`]]);export{c as t};

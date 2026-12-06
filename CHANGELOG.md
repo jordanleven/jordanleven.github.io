@@ -2,6 +2,27 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.3.0](https://github.com/jordanleven/jordanleven.com/compare/v3.2.0...v3.3.0) (2026-12-06)
+
+
+### Features
+
+* Add the drink recipe page behind a flag ([f3f47f4](https://github.com/jordanleven/jordanleven.com/commit/f3f47f45e59d943bc9bd3a1030e17663e9054e88))
+* Add the Kitchen & bar menu page ([2e341e6](https://github.com/jordanleven/jordanleven.com/commit/2e341e674edef1ceea3066f7250b5797c36527d0))
+* Cross-fade the lightbox dots on a wrap ([1090bb8](https://github.com/jordanleven/jordanleven.com/commit/1090bb8d7fe52751f4d0f18653ec5630adb4a9bf))
+* Drop the photo river's edge fade ([80af776](https://github.com/jordanleven/jordanleven.com/commit/80af7767ef9f2d4e519979dac67fd5326692c417))
+* Ease the switch between light and dark ([fc000e3](https://github.com/jordanleven/jordanleven.com/commit/fc000e36ff30aab78a81ccf87d6021389681b9dd))
+* Grow link lines from the left on hover ([730b0f5](https://github.com/jordanleven/jordanleven.com/commit/730b0f584b75b4d9627f4742330018c738888137))
+* Leave pageless crumbs off the breadcrumb ([395a494](https://github.com/jordanleven/jordanleven.com/commit/395a49456fbe9a2d55d2938fc1b5060f3b3f49ff))
+* Put the latest recipe's month in its label ([58c7baa](https://github.com/jordanleven/jordanleven.com/commit/58c7baa6b69d1de084bec54909b53205e127e7de))
+* Show a pill behind dots while scrubbing ([02c7408](https://github.com/jordanleven/jordanleven.com/commit/02c74088b1c5639635e0a9bdad871d08e6f17508))
+
+
+### Bug Fixes
+
+* Hold a chosen color mode and scope easing ([ecefde2](https://github.com/jordanleven/jordanleven.com/commit/ecefde29d75bdbccaaea98c71e1ee9b27767e8b1))
+* Tighten copy across the site ([4033a7d](https://github.com/jordanleven/jordanleven.com/commit/4033a7d2cec4e7886ec05f45f3f380dcde57e5b0))
+
 ## [3.2.0](https://github.com/jordanleven/jordanleven.com/compare/v3.1.1...v3.2.0) (2026-12-03)
 
 
