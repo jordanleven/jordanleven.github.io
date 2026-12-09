@@ -1,1 +1,0 @@
-import{X as e,dt as t,n,pt as r}from"#entry";var i={};function a(n,i){return t(),e(`blockquote`,null,[r(n.$slots,`default`)])}var o=Object.assign(n(i,[[`render`,a]]),{__name:`ProseBlockquote`});export{o as default};

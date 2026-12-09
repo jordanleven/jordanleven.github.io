@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{W as e,Z as t,et as n,ft as r,n as i,nt as a,ot as o,pt as s}from"#entry";import{a as c}from"./DKFXvqE9.js";var l={class:`menu-cards`},u=i(a({__name:`MenuCards`,props:{menus:{}},setup(i){return(a,u)=>(r(),t(`ul`,l,[(r(!0),t(e,null,s(i.menus,e=>(r(),t(`li`,{key:e.path,class:`menu-cards__item`,"data-test":`menu-cards-item`},[n(c,o({ref_for:!0},e),null,16)]))),128))]))}}),[[`__scopeId`,`data-v-3e3eb58c`]]);export{u as t};

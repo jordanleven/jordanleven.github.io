@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Rt as e,Z as t,ft as n,n as r,nt as i}from"#entry";var a={class:`page-kicker`},o=r(i({__name:`PageKicker`,props:{kicker:{}},setup(r){return(i,o)=>(n(),t(`div`,a,e(r.kicker),1))}}),[[`__scopeId`,`data-v-b68c2d59`]]);export{o as t};

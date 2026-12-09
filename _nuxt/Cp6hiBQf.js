@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{k as e}from"#entry";import{l as t}from"./BTm9VZ6J.js";var n={drinkRecipes:`qa`,featuredMenus:`qa`},r=(e,n)=>{let r=t.indexOf(n),i=r!==-1;return Object.fromEntries(Object.entries(e).map(([e,n])=>[e,i&&r<=t.indexOf(n)]))},i=()=>{let{public:{appEnv:t}}=e(),i=r(n,t);return{isFeatureFlagActive:e=>i[e]??!1}};export{i as t};

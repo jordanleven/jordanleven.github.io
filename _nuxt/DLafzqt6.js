@@ -1,0 +1,1 @@
+import{Z as e,ft as t,mt as n,n as r}from"#entry";var i={};function a(r,i){return t(),e(`p`,null,[n(r.$slots,`default`)])}var o=Object.assign(r(i,[[`render`,a]]),{__name:`ProseP`});export{o as default};

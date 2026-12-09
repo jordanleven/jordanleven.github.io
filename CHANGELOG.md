@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.4.0](https://github.com/jordanleven/jordanleven.com/compare/v3.3.0...v3.4.0) (2026-12-09)
+
+
+### Features
+
+* Add the Kitchen & bar menus index ([0fe472c](https://github.com/jordanleven/jordanleven.com/commit/0fe472c825ded3a03e76ee5334656decd7dc0a24))
+* Dissolve lightbox photos between steps ([fa0f951](https://github.com/jordanleven/jordanleven.com/commit/fa0f9510b80fca88e9838dbabdfcae2bf8497c7a))
+* Expand the Titanic dinner's intro ([373042f](https://github.com/jordanleven/jordanleven.com/commit/373042f58a1c5113162952a454924dcf2494cabc))
+* Lay writing posts out as projects ([c9b564c](https://github.com/jordanleven/jordanleven.com/commit/c9b564c99902b71120bb8334d90921d532bdb079))
+* Name a post's link by its format ([11f6910](https://github.com/jordanleven/jordanleven.com/commit/11f69101c3d9c3bfab543ba2bf5f1f4f5b1c81d7))
+* Preload the lightbox's neighboring photos ([8ce90d0](https://github.com/jordanleven/jordanleven.com/commit/8ce90d0e933b0cee1081f9741a75bb38d728c9d5))
+* Show a post's topics in its rail ([9ee884b](https://github.com/jordanleven/jordanleven.com/commit/9ee884b6ff351d11f31f798fbc536e2a2f44c804))
+* Show Featured menus on the Kitchen page ([f9a512c](https://github.com/jordanleven/jordanleven.com/commit/f9a512c807d91c14ad5ed7c982dd6c232fa3326d))
+* Underline a post's link on hover ([c0dc6e9](https://github.com/jordanleven/jordanleven.com/commit/c0dc6e9f8bd029b9ddded63c5c84572a24a65456))
+
+
+### Bug Fixes
+
+* Collapse repeated slashes in URLs ([30ce74d](https://github.com/jordanleven/jordanleven.com/commit/30ce74dc723074af4b139de2c2a73697cbcf86f9))
+
 ## [3.3.0](https://github.com/jordanleven/jordanleven.com/compare/v3.2.0...v3.3.0) (2026-12-06)
 
 
