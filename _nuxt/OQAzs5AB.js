@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{At as e,Ot as t,Xt as n,Zt as r,lt as i,n as a,pt as o,vt as s}from"#entry";var c=a(s({__name:`BaseTag`,props:{tone:{default:`default`},variant:{default:`pill`}},setup(a){let s=a,c=i(()=>[`base-tag--${s.variant}`,`base-tag--${s.tone}`]);return(i,a)=>(t(),o(`span`,{class:r([`base-tag`,n(c)])},[e(i.$slots,`default`,{},void 0,!0)],2))}}),[[`__scopeId`,`data-v-b8d09373`]]);export{c as t};

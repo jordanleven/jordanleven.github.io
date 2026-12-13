@@ -2,6 +2,55 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.5.0](https://github.com/jordanleven/jordanleven.com/compare/v3.4.0...v3.5.0) (2026-12-13)
+
+
+### Features
+
+* Add How this works to Kitchen stats ([6d0db35](https://github.com/jordanleven/jordanleven.com/commit/6d0db35ec7c3b68227edb6228fcdc3b10a182863))
+* Add the Cocktail recipes index ([ccf34bf](https://github.com/jordanleven/jordanleven.com/commit/ccf34bf6afc67077ab7272aaf550104b6e25f37d))
+* Add the remaining menus ([d233e9f](https://github.com/jordanleven/jordanleven.com/commit/d233e9fb61571676495f117adb86b5c6e3475574))
+* Bleed Featured menus past column ([00a62d2](https://github.com/jordanleven/jordanleven.com/commit/00a62d2fbf2828d3fcd5834c891424044b7b4b8c))
+* Browse projects by technology ([8049b0e](https://github.com/jordanleven/jordanleven.com/commit/8049b0ee4abf96f7b8d49a83c5a15fe67ac40fef)), closes [#1320](https://github.com/jordanleven/jordanleven.com/issues/1320)
+* Build repeated design from shared parts ([e503150](https://github.com/jordanleven/jordanleven.com/commit/e503150ba16793745819b3b3538e10c497e4ea86))
+* Click to zoom lightbox photos on desktop ([14e0684](https://github.com/jordanleven/jordanleven.com/commit/14e0684b8afbf90ddc87db1439eefab7ff5234a6)), closes [#1353](https://github.com/jordanleven/jordanleven.com/issues/1353)
+* Cut the hobby photo fade for less motion ([a8d29cd](https://github.com/jordanleven/jordanleven.com/commit/a8d29cd2c8b060231ef79a814a49c7deb55ff823)), closes [#1365](https://github.com/jordanleven/jordanleven.com/issues/1365)
+* Drop the orange labels above titles ([0628633](https://github.com/jordanleven/jordanleven.com/commit/0628633d1a98dbe351ed77a82d777ec2816c22f6))
+* Fade to the next hobby photo on hover ([7f4fb1f](https://github.com/jordanleven/jordanleven.com/commit/7f4fb1fd31b46d51d2c0314211c92027af5c976f)), closes [#1365](https://github.com/jordanleven/jordanleven.com/issues/1365)
+* Give every project link one quiet style ([21c4bd3](https://github.com/jordanleven/jordanleven.com/commit/21c4bd3ab006386a85aa0e07affab09dcafd42f8)), closes [#f5f5f7](https://github.com/jordanleven/jordanleven.com/issues/f5f5f7) [#a1a1a6](https://github.com/jordanleven/jordanleven.com/issues/a1a1a6) [#1364](https://github.com/jordanleven/jordanleven.com/issues/1364)
+* Introduce me plainly on the homepage ([9c71b8e](https://github.com/jordanleven/jordanleven.com/commit/9c71b8e88430b9e12a481725bd70cf29b5861dc6))
+* Let a menu pick its second column's start ([22b2311](https://github.com/jordanleven/jordanleven.com/commit/22b2311aa7a660d9d03fb309e93e0a270074742a))
+* Link drinks on menus to their recipes ([97b048c](https://github.com/jordanleven/jordanleven.com/commit/97b048cd17b22b66152bf72d7b22dc50d94a6acd))
+* List the menus a drink was served at ([095c4e6](https://github.com/jordanleven/jordanleven.com/commit/095c4e685f06ded6dbfec934493a5a50fb41f3d8))
+* Name the Kitchen galleries plainly ([42eee37](https://github.com/jordanleven/jordanleven.com/commit/42eee37a39e90b203157ed129289d65613441c0c))
+* Nudge the 404 stage's arrow as others do ([1cdaa83](https://github.com/jordanleven/jordanleven.com/commit/1cdaa83cd633105a62b798f5ebb482cb64e6215c)), closes [#1303](https://github.com/jordanleven/jordanleven.com/issues/1303)
+* Open dish photos from the Kitchen week card ([263e49e](https://github.com/jordanleven/jordanleven.com/commit/263e49ed341959c4c4e8d50110e3a0cfd28ce6c0)), closes [#1386](https://github.com/jordanleven/jordanleven.com/issues/1386)
+* Redesign the top of the Kitchen page ([000e2af](https://github.com/jordanleven/jordanleven.com/commit/000e2af785e8dc280b5fab990b2df90ac5a79bdd)), closes [#1368](https://github.com/jordanleven/jordanleven.com/issues/1368)
+* Release drink recipes and Featured menus ([38523de](https://github.com/jordanleven/jordanleven.com/commit/38523ded0512edcce9899dd21c15b8914f2c7807))
+* Report when a loading image is revealed ([5236aea](https://github.com/jordanleven/jordanleven.com/commit/5236aea6a01f177168bebb794200365446148590))
+* Set dates in Neutrif Studio ([80c410a](https://github.com/jordanleven/jordanleven.com/commit/80c410a1c2b4ee25845ff7063fe86439945b1d72)), closes [#1303](https://github.com/jordanleven/jordanleven.com/issues/1303)
+* Set dish accompaniments under the name ([2c8426d](https://github.com/jordanleven/jordanleven.com/commit/2c8426de289cb059621169a46c75a1886bbcbadc))
+* Show build log photos in each gallery ([c2399ed](https://github.com/jordanleven/jordanleven.com/commit/c2399edd7c7011be49428b60bbc8384590bda3b2)), closes [#1322](https://github.com/jordanleven/jordanleven.com/issues/1322)
+* Show drink recipes on Kitchen & bar ([c6fbafe](https://github.com/jordanleven/jordanleven.com/commit/c6fbafe1df7ed8f5a0c82862a0738232b03ebbda))
+* Show only the main dish on gallery tiles ([2be4b8b](https://github.com/jordanleven/jordanleven.com/commit/2be4b8b080fb3dc790e6c584e34ca79b8f2a5fcc))
+* Show the menus around each menu ([3885509](https://github.com/jordanleven/jordanleven.com/commit/388550995d4c0ac480a35d6ac99ffa167bd6230c))
+* Show two Featured menus in focus at a time ([04b34c4](https://github.com/jordanleven/jordanleven.com/commit/04b34c446253db3e1033e4dbd5ff28ef9231e5fd))
+* Shuffle the Photography photos on each load ([cad1901](https://github.com/jordanleven/jordanleven.com/commit/cad19012743038f51472ceb2e5db54a021d9d0f9)), closes [#1350](https://github.com/jordanleven/jordanleven.com/issues/1350)
+* Turn the console greeting into a magic trick ([7e90c28](https://github.com/jordanleven/jordanleven.com/commit/7e90c28c41b0ecdef66a73d11d0d3542e1b89bf6))
+* Use the shared round button in two places ([63fa379](https://github.com/jordanleven/jordanleven.com/commit/63fa379a83adf2f9ba94d755af052f4b8e0f3724))
+
+
+### Bug Fixes
+
+* Call Alan Grant's paper set trees, not rocks ([79cfe80](https://github.com/jordanleven/jordanleven.com/commit/79cfe80cf5e4a6636e0e0533aab1ed9f99b262a9))
+* Fall back to a page load if payloads fail ([0283896](https://github.com/jordanleven/jordanleven.com/commit/0283896fd31ac9f725122817326f12d1133e2b6d)), closes [#1072](https://github.com/jordanleven/jordanleven.com/issues/1072)
+* Keep lightbox dots in place on phones ([d6f07ef](https://github.com/jordanleven/jordanleven.com/commit/d6f07efa8e8942cfd85be56d9ade21d2f61cb7fc)), closes [#1352](https://github.com/jordanleven/jordanleven.com/issues/1352)
+* Keep the card's turn hint off its name ([ab85fa7](https://github.com/jordanleven/jordanleven.com/commit/ab85fa745a13eb0730271ad7a338d8197f80b0fd))
+* Keep the focused Kitchen 404 row in view ([ac65e85](https://github.com/jordanleven/jordanleven.com/commit/ac65e85bb1de53660db950e16c4b0e158363c8c9)), closes [#1375](https://github.com/jordanleven/jordanleven.com/issues/1375)
+* Keep unreleased menu photos out of builds ([38208d3](https://github.com/jordanleven/jordanleven.com/commit/38208d3d1d5dd35f47bb43b80cc20b79aff1163d))
+* Lower Force Refresh's installs to 3,000+ ([07595a3](https://github.com/jordanleven/jordanleven.com/commit/07595a31542397fcc23dbde93364c280a41b1599))
+* Name the bar's cherry drink Cherry Herb Sour ([462f83f](https://github.com/jordanleven/jordanleven.com/commit/462f83f465e3a82d248c479f8a059d757f408100))
+
 ## [3.4.0](https://github.com/jordanleven/jordanleven.com/compare/v3.3.0...v3.4.0) (2026-12-09)
 
 

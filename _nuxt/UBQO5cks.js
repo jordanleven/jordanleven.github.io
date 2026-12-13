@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ot as e,en as t,ft as n,gt as r,n as i,pt as a,vt as o}from"#entry";import{t as s}from"./Bz36BD_1.js";var c={class:`page-header`},l={key:0,class:`page-header__subtitle`},u=i(o({__name:`PageHeader`,props:{title:{},subtitle:{}},setup(i){return(o,u)=>(e(),a(`div`,c,[r(s,{class:`page-header__title`,title:i.title},null,8,[`title`]),i.subtitle?(e(),a(`p`,l,t(i.subtitle),1)):n(``,!0)]))}}),[[`__scopeId`,`data-v-9ed423a6`]]);export{u as t};
