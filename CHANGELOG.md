@@ -1,6 +1,24 @@
 # Changelog
 
-All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
+All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
+
+## [3.6.0](https://github.com/jordanleven/jordanleven.com/compare/v3.5.0...v3.6.0) (2026-12-16)
+
+### Features
+
+* Mute dark-mode text to [#a1a1a6](https://github.com/jordanleven/jordanleven.com/issues/a1a1a6) ([bf442ea](https://github.com/jordanleven/jordanleven.com/commit/bf442eaa381bbbe3eace02744e952e125208e337)), references [#aeaeb2](https://github.com/jordanleven/jordanleven.com/issues/aeaeb2)
+* Open Featured menu photos from the week card ([f7c434a](https://github.com/jordanleven/jordanleven.com/commit/f7c434a747efaa91823c7bb857232b1b0a16586a)), references [#1388](https://github.com/jordanleven/jordanleven.com/issues/1388)
+* Raise the header to 76px, 64px on phones ([0d0fb7b](https://github.com/jordanleven/jordanleven.com/commit/0d0fb7b5636a471e3b42d82a002ff4bea1cddc6b))
+* Set kickers in Fira Sans ([5e91551](https://github.com/jordanleven/jordanleven.com/commit/5e9155147a0ff17b90f159b83a906af14845c1a4))
+* Set page titles at 60px, 40px on phones ([99c81f1](https://github.com/jordanleven/jordanleven.com/commit/99c81f11c7354f1fea597e575f6d194a4431c199))
+* Track in-page interactions in Plausible ([d3bccc1](https://github.com/jordanleven/jordanleven.com/commit/d3bccc13d27f55a50ba4058650b4b09ab6e0bfb2))
+* Track outbound link clicks in Plausible ([c85714a](https://github.com/jordanleven/jordanleven.com/commit/c85714a3b78ddcfda32971d278235c5dfb540a53))
+
+### Bug Fixes
+
+* Check every technology name for slug clashes ([26c9806](https://github.com/jordanleven/jordanleven.com/commit/26c9806adaf95901838937e9b6c49d25af55628b))
+* Pass the pager tile its year as text ([c560a83](https://github.com/jordanleven/jordanleven.com/commit/c560a8386224fe09084b1ceafef9b73825fc6b43))
+* Show week card photos as their galleries do ([3d87fbf](https://github.com/jordanleven/jordanleven.com/commit/3d87fbf230be5d1e22833d2cda6b6d39ed69457c))
 
 ## [3.5.0](https://github.com/jordanleven/jordanleven.com/compare/v3.4.0...v3.5.0) (2026-12-13)
 

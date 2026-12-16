@@ -1,1 +1,0 @@
-.hobby-entry-pager[data-v-aadb33a0]{grid-template-columns:minmax(0,1fr);gap:.75rem;display:grid}.hobby-entry-pager__card--older[data-v-aadb33a0]{grid-column:1}@media (width>=610px){.hobby-entry-pager[data-v-aadb33a0]{grid-template-columns:repeat(2,minmax(0,1fr))}.hobby-entry-pager__card--newer[data-v-aadb33a0]{grid-column:2}}
