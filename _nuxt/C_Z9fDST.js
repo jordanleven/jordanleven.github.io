@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{l as e}from"./N8JInKYW.js";var t=e=>[...e].sort((e,t)=>Date.parse(t.date)-Date.parse(e.date)).map(({path:e,title:t})=>({path:e,title:t})),n=e=>e.toLocaleLowerCase(`en-US`),r=(t,r)=>{let i=n(r);return t.some(({dishes:t})=>t.some(t=>n(e(t))===i))},i=(e,n)=>t(n.filter(({sections:t})=>r(t,e))),a=(e,t)=>{let r=n(e);return t.find(({name:e})=>n(e)===r)},o=(e,t)=>t.filter(({name:t})=>r(e,t));export{t as i,o as n,i as r,a as t};

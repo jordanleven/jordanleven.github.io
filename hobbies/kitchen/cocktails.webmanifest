@@ -1,0 +1,16 @@
+{
+  "description": "What I mix at home and for parties.",
+  "display": "standalone",
+  "icons": [
+    {
+      "sizes": "256x256",
+      "src": "/images/favicons/favicon.png",
+      "type": "image/png"
+    }
+  ],
+  "id": "/hobbies/kitchen/cocktails",
+  "name": "Cocktail recipes",
+  "scope": "/hobbies/kitchen/cocktails",
+  "short_name": "Cocktail recipes",
+  "start_url": "/hobbies/kitchen/cocktails"
+}

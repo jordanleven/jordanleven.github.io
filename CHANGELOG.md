@@ -2,6 +2,51 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [3.7.0](https://github.com/jordanleven/jordanleven.com/compare/v3.6.0...v3.7.0) (2026-12-20)
+
+### Features
+
+* Add a local Storybook of the Base components ([18e3f1e](https://github.com/jordanleven/jordanleven.com/commit/18e3f1ed5a53a4ec300c8427e2aa8cab81cc8e6c)), closes [#1394](https://github.com/jordanleven/jordanleven.com/issues/1394)
+* Add an About Page ([8fa27ac](https://github.com/jordanleven/jordanleven.com/commit/8fa27ac858129f4ea73f99b2fc1e9f5075ab0725)), closes [#1443](https://github.com/jordanleven/jordanleven.com/issues/1443)
+* Add jordan.hire() to the Console Trick ([39b8707](https://github.com/jordanleven/jordanleven.com/commit/39b8707d3ebc46dff5a7abbc03aeb05fc0550c1a)), closes [#1429](https://github.com/jordanleven/jordanleven.com/issues/1429)
+* Add Recipe Structured Data to Drink Pages ([6ca5503](https://github.com/jordanleven/jordanleven.com/commit/6ca550384485d868afb85f0ebe5f05e870c37019)), closes [#1431](https://github.com/jordanleven/jordanleven.com/issues/1431)
+* Bring the Kitchen Source Line Up in Busy Weeks ([7598504](https://github.com/jordanleven/jordanleven.com/commit/7598504e2d4b35c46889a9c9e274bb948d8ed28a))
+* Cut the Console Down to the Magic Trick ([526c1f9](https://github.com/jordanleven/jordanleven.com/commit/526c1f9126ba29d77c1ed4f6cbde80d4346ae3bf))
+* Drop the Orange Border on the Week of Card ([46c99af](https://github.com/jordanleven/jordanleven.com/commit/46c99af8b948be3de42983e06e5e72ec1b493671))
+* Fix share tags and publish a sitemap ([70ab163](https://github.com/jordanleven/jordanleven.com/commit/70ab163d949ed9ef782598786f21fc290ddb0e23)), closes [#1418](https://github.com/jordanleven/jordanleven.com/issues/1418)
+* Freeze each finished year's kitchen stats ([25e8efc](https://github.com/jordanleven/jordanleven.com/commit/25e8efccd226ee8ae2f66378c8ba63864096e475))
+* Give Contact the Project Links' Quiet Style ([c14d07f](https://github.com/jordanleven/jordanleven.com/commit/c14d07fa5648c86736a4d666cc409f249cd568fa)), closes [#1422](https://github.com/jordanleven/jordanleven.com/issues/1422), references [#1364](https://github.com/jordanleven/jordanleven.com/issues/1364)
+* Give Lifting Cards a Neutral Hover Border ([6681256](https://github.com/jordanleven/jordanleven.com/commit/668125679c3074002f9e4557f390bb85f1efae47)), references [#1443](https://github.com/jordanleven/jordanleven.com/issues/1443)
+* Jump the menus while the dots are scrubbed ([265ac87](https://github.com/jordanleven/jordanleven.com/commit/265ac870b5fd2132511d64aefebbb47ff9d47786))
+* Leave Magic's favorite tricks unnumbered ([3637b18](https://github.com/jordanleven/jordanleven.com/commit/3637b182b802a37bcaf788aaede5570604d3470c))
+* Link Dish Photos to the Menus They Served ([db67c44](https://github.com/jordanleven/jordanleven.com/commit/db67c4432ccee5ee053d59fe1fdb3e56fe36e21b)), closes [#1410](https://github.com/jordanleven/jordanleven.com/issues/1410), references [#1313](https://github.com/jordanleven/jordanleven.com/issues/1313)
+* Link None of the Kitchen Stats ([0777a69](https://github.com/jordanleven/jordanleven.com/commit/0777a697664930e4429f4da3a5a6088825713792))
+* Link Writing Topics to Technology Pages ([6ff75dc](https://github.com/jordanleven/jordanleven.com/commit/6ff75dc4a59965a4c3838e3dce9f6ba3ccc15c4b)), closes [#1407](https://github.com/jordanleven/jordanleven.com/issues/1407)
+* Make the Cocktail Recipes Work Offline ([c508da1](https://github.com/jordanleven/jordanleven.com/commit/c508da117f5492b5ce9a8629fb23195daadf3d15)), closes [#1433](https://github.com/jordanleven/jordanleven.com/issues/1433)
+* Raise dark cards a surface step, not a shadow ([ccafea1](https://github.com/jordanleven/jordanleven.com/commit/ccafea1042c6fc7ec14d6a0bf949855e109e2377)), references [#1402](https://github.com/jordanleven/jordanleven.com/issues/1402)
+* Read Force Refresh's Stats From WordPress.org ([1d60be8](https://github.com/jordanleven/jordanleven.com/commit/1d60be8987340c79517589ea5cb22b35dff1846a))
+* Scroll a Carousel's Steps by Script ([9d1d3a7](https://github.com/jordanleven/jordanleven.com/commit/9d1d3a78ec98a14004de78643c8a591c076c964e))
+* Serve lightbox photos at 3200px wide ([305b3cc](https://github.com/jordanleven/jordanleven.com/commit/305b3cc89f0db92a88f25a824d7316b62c6aa661))
+* Serve lighter images ([597957d](https://github.com/jordanleven/jordanleven.com/commit/597957dc58a51ffb7d13354d5a5f96b6cf218ef5)), closes [#1423](https://github.com/jordanleven/jordanleven.com/issues/1423)
+* Set Kitchen Stat Labels and Tabs in Neutrif Studio ([05abda0](https://github.com/jordanleven/jordanleven.com/commit/05abda09efb76a26c51fee7e8ea3e8ed48624288))
+* Show Past Years on the Kitchen Stats ([e07f4ce](https://github.com/jordanleven/jordanleven.com/commit/e07f4cebda173c9fdf4b26e0e9cc4a86f7500d86)), closes [#1409](https://github.com/jordanleven/jordanleven.com/issues/1409)
+* Suggest More Like This After Each Page ([99835ea](https://github.com/jordanleven/jordanleven.com/commit/99835ea9893aa3eb6f0b15be1ca4e11c7b1a0a11)), closes [#1432](https://github.com/jordanleven/jordanleven.com/issues/1432)
+
+### Bug Fixes
+
+* Call the Twitter Link X ([5f80360](https://github.com/jordanleven/jordanleven.com/commit/5f8036069cadc070e745f19f0be126b5731ea335))
+* Draw the Kitchen Stats' Zero Without a Slash ([4e081fa](https://github.com/jordanleven/jordanleven.com/commit/4e081fae38ce149d936444d29c218d7d35a76d86))
+* Drop the console drink's glass and large type ([618ff8f](https://github.com/jordanleven/jordanleven.com/commit/618ff8f58e2e50e94aa172e2c465c835c138370a))
+* Fail the Build on Links to Missing Pages ([9969e7e](https://github.com/jordanleven/jordanleven.com/commit/9969e7eb7ab7b01f8b992597eee03daf92598afa)), closes [#1416](https://github.com/jordanleven/jordanleven.com/issues/1416)
+* Focus and announce the contact form's result ([0275252](https://github.com/jordanleven/jordanleven.com/commit/02752520760130379431bf62401325edcbc15ea9)), closes [#1417](https://github.com/jordanleven/jordanleven.com/issues/1417)
+* Head the Hobby Nav "All Hobbies" ([bf778f2](https://github.com/jordanleven/jordanleven.com/commit/bf778f2ed983e3534fe70247ecdf5a8b7ca77c24)), closes [#1421](https://github.com/jordanleven/jordanleven.com/issues/1421)
+* Hold AA contrast on every token surface ([b91e03e](https://github.com/jordanleven/jordanleven.com/commit/b91e03e36bfaac307d47d3fc93edeb1550fb2f08)), references [#1402](https://github.com/jordanleven/jordanleven.com/issues/1402) [#1402](https://github.com/jordanleven/jordanleven.com/issues/1402)
+* Keep detail page bodies readable on tablets ([0d4ffcc](https://github.com/jordanleven/jordanleven.com/commit/0d4ffcc267386dd3c04a90805fee6405d6a21ebb)), closes [#1420](https://github.com/jordanleven/jordanleven.com/issues/1420)
+* Keep Featured Menus Fading in Step in Safari ([ed6fa2f](https://github.com/jordanleven/jordanleven.com/commit/ed6fa2ff9071084454646f8b973d9c2689ad1df3))
+* Keep the footer year from breaking hydration ([60cda13](https://github.com/jordanleven/jordanleven.com/commit/60cda13846a23b3e9c55a7bd8fa80960a3dd99f2)), closes [#1415](https://github.com/jordanleven/jordanleven.com/issues/1415)
+* Preload each font once ([9378e42](https://github.com/jordanleven/jordanleven.com/commit/9378e42d720bb51d744866e2c621b517b560736a)), closes [#1401](https://github.com/jordanleven/jordanleven.com/issues/1401)
+* Trim the fonts and JavaScript ([8f9faf3](https://github.com/jordanleven/jordanleven.com/commit/8f9faf3b8c23992316cf876374085a5d8d2881dd)), closes [#1425](https://github.com/jordanleven/jordanleven.com/issues/1425)
+
 ## [3.6.0](https://github.com/jordanleven/jordanleven.com/compare/v3.5.0...v3.6.0) (2026-12-16)
 
 ### Features

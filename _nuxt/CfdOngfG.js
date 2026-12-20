@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Kt as e,at as t,bt as n,ct as r,it as i,n as a,ut as o}from"#entry";import{t as s}from"./Dg56w26d.js";var c={class:`page-header`},l={key:0,class:`page-header__subtitle`},u=a(o({__name:`PageHeader`,props:{title:{},subtitle:{}},setup(a){return(o,u)=>(n(),t(`div`,c,[r(s,{class:`page-header__title`,title:a.title},null,8,[`title`]),a.subtitle?(n(),t(`p`,l,e(a.subtitle),1)):i(``,!0)]))}}),[[`__scopeId`,`data-v-8d1e6c74`]]);export{u as t};

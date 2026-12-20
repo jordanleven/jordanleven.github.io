@@ -1,2 +1,0 @@
-//# allFunctionsCalledOnLoad
-import{Mt as e,St as t,_t as n,bt as r,gt as i,in as a,n as o}from"#entry";import{t as s}from"./B04MhECF.js";var c={class:`page-header`},l={key:0,class:`page-header__subtitle`},u=o(t({__name:`PageHeader`,props:{title:{},subtitle:{}},setup(t){return(o,u)=>(e(),n(`div`,c,[r(s,{class:`page-header__title`,title:t.title},null,8,[`title`]),t.subtitle?(e(),n(`p`,l,a(t.subtitle),1)):i(``,!0)]))}}),[[`__scopeId`,`data-v-9ed423a6`]]);export{u as t};

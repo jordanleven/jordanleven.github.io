@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=[{label:`GitHub`,url:`https://github.com/jordanleven/`},{label:`LinkedIn`,url:`https://www.linkedin.com/in/jordanleven/`},{label:`X`,url:`https://x.com/jordanleven`}],t=()=>({socialLinks:e});export{t};
