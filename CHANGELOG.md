@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [3.8.0](https://github.com/jordanleven/jordanleven.com/compare/v3.7.0...v3.8.0) (2026-12-25)
+
+### Features
+
+* Add Bourbon Chicken to the Week of Card ([aec161c](https://github.com/jordanleven/jordanleven.com/commit/aec161cd2f0a3b13452d5cba9ac7a7de3ff1e7e7))
+* Add the 2026 Holiday Open House Menu ([83f6809](https://github.com/jordanleven/jordanleven.com/commit/83f680993005334f634e00ea52496c7ab30984a4))
+* Count a Baked Dish Made Ahead for a Party Once ([d327d39](https://github.com/jordanleven/jordanleven.com/commit/d327d3904e244445c317ce7063ec9edb6b97eb38))
+* Give Each Dinner Party a Band on the Card ([5f465b5](https://github.com/jordanleven/jordanleven.com/commit/5f465b5c42015e0672cdcc0c494fde9cef5ecb54))
+* Hold Back Menus Until After Their Day ([09481f5](https://github.com/jordanleven/jordanleven.com/commit/09481f5302ef63920b06101c93cd29279626bf5a))
+* Keep Menu-Only Dishes Off the Kitchen Grid ([6d95aa6](https://github.com/jordanleven/jordanleven.com/commit/6d95aa6079a73214c9c86ad726a9c8e2cd2b0d07))
+* Open Photos From a Dinner Party's Dishes ([6de3f5a](https://github.com/jordanleven/jordanleven.com/commit/6de3f5a255fb07eb7674a219f2e412facdfe19c4))
+* Quiet the Week Card's Photo Links ([c2cfadd](https://github.com/jordanleven/jordanleven.com/commit/c2cfadd64e0d38d1bb7eebaf068386894696a549))
+* Show a Dinner Party as One Line ([0b005ba](https://github.com/jordanleven/jordanleven.com/commit/0b005ba35e8c0955e18ad735282482c3fa92fd6d))
+
+### Bug Fixes
+
+* Drop the Extra Dot in the Footer ([f7a2c99](https://github.com/jordanleven/jordanleven.com/commit/f7a2c99af82a14aecea9b4df7c2683d64b053c27))
+* Read Captioned Photos' Alt Text When Opened ([17131d0](https://github.com/jordanleven/jordanleven.com/commit/17131d03629eb753f61d8828f2a27be422ff77e6))
+* Ring a Closed Photo Only for the Keyboard ([e53a942](https://github.com/jordanleven/jordanleven.com/commit/e53a94240957c818d6215363decee5fb35430f0d))
+
 ## [3.7.0](https://github.com/jordanleven/jordanleven.com/compare/v3.6.0...v3.7.0) (2026-12-20)
 
 ### Features
