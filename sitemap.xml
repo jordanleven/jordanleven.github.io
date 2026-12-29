@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://jordanleven.com/</loc></url>
+  <url><loc>https://jordanleven.com/about</loc></url>
   <url><loc>https://jordanleven.com/contact</loc></url>
   <url><loc>https://jordanleven.com/hobbies</loc></url>
   <url><loc>https://jordanleven.com/hobbies/costumes</loc></url>
@@ -39,6 +40,11 @@
   <url><loc>https://jordanleven.com/work/billables-buddy</loc></url>
   <url><loc>https://jordanleven.com/work/cmb-to-nyc</loc></url>
   <url><loc>https://jordanleven.com/work/eastern-effects</loc></url>
+  <url><loc>https://jordanleven.com/work/employers</loc></url>
+  <url><loc>https://jordanleven.com/work/employers/huemor</loc></url>
+  <url><loc>https://jordanleven.com/work/employers/personal</loc></url>
+  <url><loc>https://jordanleven.com/work/employers/sparkbox</loc></url>
+  <url><loc>https://jordanleven.com/work/employers/uva</loc></url>
   <url><loc>https://jordanleven.com/work/force-refresh</loc></url>
   <url><loc>https://jordanleven.com/work/givingtohoosday-2017</loc></url>
   <url><loc>https://jordanleven.com/work/givingtohoosday-2018</loc></url>

@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [3.11.0](https://github.com/jordanleven/jordanleven.com/compare/v3.10.1...v3.11.0) (2026-12-29)
+
+### Features
+
+* Launch the About Page ([1792432](https://github.com/jordanleven/jordanleven.com/commit/17924320d79bfa043b88f5e533b0f642c12a9a17))
+
+### Bug Fixes
+
+* Keep the Page Still When Videos Swap ([29bb19e](https://github.com/jordanleven/jordanleven.com/commit/29bb19eeae51cfdc6e2f7e51d519f74401793bb9))
+
 ## [3.10.1](https://github.com/jordanleven/jordanleven.com/compare/v3.10.0...v3.10.1) (2026-12-29)
 
 ## [3.10.0](https://github.com/jordanleven/jordanleven.com/compare/v3.9.0...v3.10.0) (2026-12-29)

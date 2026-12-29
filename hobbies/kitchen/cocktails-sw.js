@@ -51,13 +51,13 @@ const OFFLINE = {
     "/_nuxt/CIRSGDYY.js",
     "/_nuxt/CRKRqG9v.js",
     "/_nuxt/CUfIzH9h.js",
+    "/_nuxt/C_8W7oiF.js",
     "/_nuxt/CcEF_xho.js",
     "/_nuxt/CfdOngfG.js",
     "/_nuxt/Chiy8oWy.js",
     "/_nuxt/Cxf9hjOc.js",
     "/_nuxt/D42rBYTG.js",
     "/_nuxt/D6WGWHkc.js",
-    "/_nuxt/DEe12s-Q.js",
     "/_nuxt/DOPKiBhR.js",
     "/_nuxt/Default.DvWLt1pg.css",
     "/_nuxt/Dg56w26d.js",
@@ -75,7 +75,7 @@ const OFFLINE = {
     "/_nuxt/PageTitle.RpGcnJhJ.css",
     "/_nuxt/TheHobbyNotFound.d4fNWz9x.css",
     "/_nuxt/_drink_.CH0Ip6qc.css",
-    "/_nuxt/builds/meta/9d06dedc-e34d-4a93-a194-55a58674b545.json",
+    "/_nuxt/builds/meta/2c79ecf8-e2aa-48a6-aec0-44cfdbf089bf.json",
     "/_nuxt/cocktails.CvUH7Fbu.css",
     "/_nuxt/entry.D_HR-Yzp.css",
     "/_nuxt/gFtplW5g.js",
@@ -101,7 +101,7 @@ const OFFLINE = {
     "/images/favicons/favicon.png"
   ],
   "scope": "/hobbies/kitchen/cocktails",
-  "version": "9d06dedc-e34d-4a93-a194-55a58674b545"
+  "version": "2c79ecf8-e2aa-48a6-aec0-44cfdbf089bf"
 };
 
 /* global OFFLINE */
