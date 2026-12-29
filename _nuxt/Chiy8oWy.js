@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+var e=e=>Math.ceil(e*1e4)/1e4,t=({columns:t=1,gap:n=0,inset:r=40,scale:i=1}={})=>{let a=`100vw - ${r+n*(t-1)}px`,o=[t>1&&`/ ${t}`,i!==1&&`* ${e(i)}`].filter(Boolean);return o.length?`calc((${a}) ${o.join(` `)})`:`calc(${a})`},n=(e,t)=>[...e.map(([e,t])=>`(max-width: ${e-1}px) ${t}`),t].join(`, `);export{n,t};

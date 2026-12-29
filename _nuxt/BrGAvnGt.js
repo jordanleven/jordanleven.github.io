@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{R as e,S as t,Vt as n,g as r,h as i,m as a,p as o,tt as s}from"#entry";import{n as c}from"./B383zsaJ.js";var l=l=>{let{public:{siteUrl:u}}=e(),d=c();t({ogImage:s(()=>{let e=n(l);if(!e)return;let t=r(e)?d(i(e),o):e;return a(t,u)})})};export{l as t};

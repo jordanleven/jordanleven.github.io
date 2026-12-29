@@ -2,6 +2,52 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [3.10.1](https://github.com/jordanleven/jordanleven.com/compare/v3.10.0...v3.10.1) (2026-12-29)
+
+## [3.10.0](https://github.com/jordanleven/jordanleven.com/compare/v3.9.0...v3.10.0) (2026-12-29)
+
+### Features
+
+* Describe the Work Gallery Photos ([dde3c60](https://github.com/jordanleven/jordanleven.com/commit/dde3c607bdef946edc50304c43bc36a7bc96782a)), closes [#1507](https://github.com/jordanleven/jordanleven.com/issues/1507)
+* Fetch Hobby Photos at the Width Phones Show ([07e1a79](https://github.com/jordanleven/jordanleven.com/commit/07e1a79049f65ba5e53d6cbfa24d1b07b5f177a7)), closes [#1508](https://github.com/jordanleven/jordanleven.com/issues/1508)
+
+### Bug Fixes
+
+* Drop browsing-topics From Permissions-Policy ([7bc65b1](https://github.com/jordanleven/jordanleven.com/commit/7bc65b18a9e850069791404690487d13cfbefd29)), closes [#1509](https://github.com/jordanleven/jordanleven.com/issues/1509)
+* Share Pictures Small Enough for WhatsApp ([5f47cbc](https://github.com/jordanleven/jordanleven.com/commit/5f47cbc0374074d20c3df02bb77f031ecdffebab)), closes [#1513](https://github.com/jordanleven/jordanleven.com/issues/1513)
+
+## [3.9.0](https://github.com/jordanleven/jordanleven.com/compare/v3.8.0...v3.9.0) (2026-12-27)
+
+### Features
+
+* Add GivingToHoosDay 2018 to Work ([c1f1fad](https://github.com/jordanleven/jordanleven.com/commit/c1f1fad0da236b335671f9bff3cb676b59aa1501)), closes [#113](https://github.com/jordanleven/jordanleven.com/issues/113)
+* Add HUEMOR Projects to the Work Page ([47a9c2a](https://github.com/jordanleven/jordanleven.com/commit/47a9c2a8ec0e5685ab20e106e1872bb30347aaaa))
+* Add Three Capital One Projects Behind a Flag ([dbabf00](https://github.com/jordanleven/jordanleven.com/commit/dbabf00ba8c441e38aa32c56d8b628d00768c440))
+* Always Suggest Three Related Projects ([1a2db67](https://github.com/jordanleven/jordanleven.com/commit/1a2db672e8482881287ad0e23878708d0f4f8e74))
+* Give Each Employer a Page of Their Work ([7b75250](https://github.com/jordanleven/jordanleven.com/commit/7b7525081fe7f75433da35e5fb48cfa5f3a04e92))
+* Lead Each Project With Its Purpose ([3bd29d7](https://github.com/jordanleven/jordanleven.com/commit/3bd29d72866904a435c1e445981629f3d1ab4515))
+* Let a Project Name Related Ones and Describe Its Hero ([22825e4](https://github.com/jordanleven/jordanleven.com/commit/22825e4055f1a9ca17310ad578aaa36cb3531009))
+* List Every Project on the Work Page, Newest First ([4a0f3c0](https://github.com/jordanleven/jordanleven.com/commit/4a0f3c0958b3ae1116f1a648a88111a1b75bb2b9))
+* Make Contact an Open Invitation ([ac62f51](https://github.com/jordanleven/jordanleven.com/commit/ac62f51acf50ddbb6f57f974743553a0ff5b0d71))
+* Open Each Post With What It Teaches ([e1934fc](https://github.com/jordanleven/jordanleven.com/commit/e1934fce400ade44832371654ee0559f7c2beb71))
+* Preview Kitchen Weeks From the Dev Bar ([a09ad25](https://github.com/jordanleven/jordanleven.com/commit/a09ad259df9d5738bd2789a5b308ad92dd5cfb20))
+* Put the Year in GivingToHoosDay 2017's Title ([fcf6aa0](https://github.com/jordanleven/jordanleven.com/commit/fcf6aa00f5c4e5087d39062d36af56639e740227))
+* Replace Five Project Videos With New Recordings ([c4a58c7](https://github.com/jordanleven/jordanleven.com/commit/c4a58c7193976f4fcd558bd90175fe7e6d98a041))
+* Say More Than a Decade on the Homepage ([527e7c5](https://github.com/jordanleven/jordanleven.com/commit/527e7c5020e479f80128cf9ba3339b44c1577748))
+* Say When the Kitchen Numbers Change ([45a1741](https://github.com/jordanleven/jordanleven.com/commit/45a174178629e32d335ff5dae0193bdc703c3e70))
+* Show the Same Six Featured Projects on Work and the Homepage ([77e578c](https://github.com/jordanleven/jordanleven.com/commit/77e578cba769045419feb4acebd94adb54bb4fa8))
+* Show Two Videos on a Project Page ([27df62e](https://github.com/jordanleven/jordanleven.com/commit/27df62ef54fac8ab3cb58f4bbb6d8a323e8264a0))
+
+### Bug Fixes
+
+* Correct Jordan's Job Title at UVA ([81c15c8](https://github.com/jordanleven/jordanleven.com/commit/81c15c8adcc2d7053e06418bcbf7c46b1fdfdd1a))
+* Correct Two Lines in Hobbies ([8a3df5f](https://github.com/jordanleven/jordanleven.com/commit/8a3df5fb235b344e21a63040f6df5abe61b74d5c))
+* Crop Homepage Projects as Their Files Ask ([30a3d4b](https://github.com/jordanleven/jordanleven.com/commit/30a3d4b2e0f409bac31057b39291e95e3a28a7f4))
+* Describe the Secured Card Funding Picture ([61996cf](https://github.com/jordanleven/jordanleven.com/commit/61996cfdad7548eb4533d4d9776055566446e009))
+* Keep the Calendar Error From Replacing .env ([51fb3ba](https://github.com/jordanleven/jordanleven.com/commit/51fb3ba49c3199ced5c0ec1a79a98126e5a3e75b))
+* Put a Meal's Main Dish First ([472bdae](https://github.com/jordanleven/jordanleven.com/commit/472bdae46a968bf61f64f46c4bc49ac8efe46e4e))
+* Say Jordan Works Remotely From Pittsburgh ([f75c073](https://github.com/jordanleven/jordanleven.com/commit/f75c073fbede88aaf67d08ea45e6864c317ca82f))
+
 ## [3.8.0](https://github.com/jordanleven/jordanleven.com/compare/v3.7.0...v3.8.0) (2026-12-25)
 
 ### Features
